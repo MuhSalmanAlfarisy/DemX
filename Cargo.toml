@@ -1,0 +1,15 @@
+[package]
+name = "demx"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = "0.8.1"
+tokio = { version = "1.40", features = ["full"] }
+tera = "1.20.0"
+tower = "0.5.1"
+tower-http = { version = "0.6.1", features = ["fs", "trace"] }
+tracing = "0.1.40"
+tracing-subscriber = { version = "0.3.18", features = ["env-filter"] }
+rand = "0.8.5"      # <-- Tambahkan ini
+chrono = "0.4.38"   # <-- Tambahkan ini

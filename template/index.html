@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    
+    <!-- HTMX -->
+    <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- CTA Logo -->
+        <div style="margin-bottom: 20px;">
+            <a href="#" id="cta-logo">
+                <img src="/img/image.png" alt="DemX Logo CTA" style="max-width: 150px; cursor: pointer; transition: transform 0.3s; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            </a>
+        </div>
+        
+        <!-- Video Promo -->
+        <div style="margin-bottom: 30px;">
+            <video id="hero-video" src="/video/video.mp4" autoplay loop muted playsinline style="max-width: 100%; border-radius: 15px; cursor: pointer; box-shadow: 0 15px 35px rgba(0,0,0,0.2);" onclick="this.paused ? this.play() : this.pause()"></video>
+            <p style="font-size: 0.8rem; color: #999; margin-top: 5px;">*Klik video untuk pause/play</p>
+        </div>
+
+        <!-- Header -->
+        <h1>🚀 {{ title }}</h1>
+        <p class="subtitle">Landing Page Modern dengan Rust + HTMX</p>
+        
+        <!-- Feature Grid -->
+        <div class="feature-grid">
+            <div class="feature-item">
+                <h3>⚡ Cepat</h3>
+                <p>Dibangun dengan Rust untuk performa maksimal</p>
+            </div>
+            <div class="feature-item">
+                <h3>🧠 Interaktif</h3>
+                <p>HTMX membuat halaman dinamis tanpa JavaScript berat</p>
+            </div>
+            <div class="feature-item">
+                <h3>🛡️ Aman</h3>
+                <p>Type safety Rust mencegah banyak bug</p>
+            </div>
+        </div>
+        
+        <!-- Tombol Interaktif dengan HTMX -->
+        <button class="btn" 
+                hx-get="/api/sapa" 
+                hx-target="#sapaan"
+                hx-swap="innerHTML"
+                hx-trigger="click">
+            👋 Klik untuk Disapa
+        </button>
+        
+        <button class="btn" 
+                hx-get="/api/waktu" 
+                hx-target="#sapaan"
+                hx-swap="innerHTML"
+                hx-trigger="click">
+            🕐 Lihat Waktu
+        </button>
+        
+        <!-- Tempat untuk menampilkan hasil interaksi -->
+        <div id="sapaan">
+            <p style="color: #999;">Klik tombol di atas untuk berinteraksi...</p>
+        </div>
+        
+        <!-- Footer -->
+        <p style="margin-top: 40px; color: #999; font-size: 0.9rem;">
+            &copy; 2026 DemX - Dibuat dengan ❤️ menggunakan Rust & HTMX
+        </p>
+    </div>
+</body>
+</html>
