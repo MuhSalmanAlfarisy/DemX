@@ -1,4 +1,4 @@
-/* Reset dasar */
+/* Base Reset */
 * {
     margin: 0;
     padding: 0;
@@ -54,7 +54,7 @@ h1 {
     box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
 }
 
-#sapaan {
+#interaction-result {
     margin-top: 30px;
     padding: 20px;
     background: #f8f9fa;
@@ -82,7 +82,7 @@ h1 {
     color: #667eea;
     margin-bottom: 10px;
 }
-/* Animasi fade-in */
+/* Fade-in Animation */
 @keyframes fadeIn {
     from {
         opacity: 0;

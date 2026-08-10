@@ -1,19 +1,20 @@
 # DemX
 
-DemX adalah sebuah *learning project* (proyek pembelajaran) yang dibuat sebagai upaya untuk tetap produktif sambil mengeksplorasi bahasa pemrograman dan *tech stack* yang belum familiar bagi saya. 
+DemX is a personal learning project built to maintain productivity while exploring and gaining hands-on experience with an unfamiliar, modern technology stack. 
 
-Fokus utama dari project ini adalah memahami cara kerja pengembangan web modern menggunakan **Rust** (dengan *framework* Axum) sebagai *backend* dan **HTMX** sebagai antarmuka interaktif di sisi *frontend* tanpa harus mengandalkan JavaScript yang berat.
+The primary objective of this repository is to understand the mechanics of modern web development using **Rust** (via the Axum framework) as a highly performant backend, paired with **HTMX** to deliver interactive frontend experiences without relying on heavy JavaScript frameworks.
 
-## Teknologi yang Digunakan
-- **Rust (Axum)**: Web server yang cepat, aman, dan efisien.
-- **HTMX**: Untuk membangun halaman web interaktif langsung dari HTML.
-- **Tera**: Template engine untuk merender halaman HTML secara dinamis.
+## Tech Stack
+- **Rust (Axum)**: A fast, safe, and efficient web framework.
+- **HTMX**: A library that allows access to modern browser features directly from HTML, minimizing JavaScript overhead.
+- **Tera**: A powerful template engine for dynamic HTML rendering.
 
-## Cara Menjalankan
-Pastikan kamu sudah menginstal Rust (Cargo). Buka terminal di folder project dan jalankan:
+## Getting Started
+
+Ensure you have Rust and Cargo installed on your system. To run the project locally, execute the following command in the project directory:
 
 ```bash
 cargo run
 ```
 
-Buka `http://127.0.0.1:3000` di browsermu untuk melihat hasilnya.
+Once the server is running, navigate to `http://127.0.0.1:3000` in your web browser to view the application.

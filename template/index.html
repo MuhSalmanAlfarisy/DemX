@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,57 +20,57 @@
             </a>
         </div>
         
-        <!-- Video Promo -->
+        <!-- Promo Video -->
         <div style="margin-bottom: 30px;">
             <video id="hero-video" src="/video/video.mp4" autoplay loop muted playsinline style="max-width: 100%; border-radius: 15px; cursor: pointer; box-shadow: 0 15px 35px rgba(0,0,0,0.2);" onclick="this.paused ? this.play() : this.pause()"></video>
-            <p style="font-size: 0.8rem; color: #999; margin-top: 5px;">*Klik video untuk pause/play</p>
+            <p style="font-size: 0.8rem; color: #999; margin-top: 5px;">*Click the video to pause/play</p>
         </div>
 
         <!-- Header -->
         <h1>🚀 {{ title }}</h1>
-        <p class="subtitle">Landing Page Modern dengan Rust + HTMX</p>
+        <p class="subtitle">A Modern Landing Page powered by Rust + HTMX</p>
         
         <!-- Feature Grid -->
         <div class="feature-grid">
             <div class="feature-item">
-                <h3>⚡ Cepat</h3>
-                <p>Dibangun dengan Rust untuk performa maksimal</p>
+                <h3>⚡ Blazing Fast</h3>
+                <p>Engineered with Rust for uncompromising backend performance</p>
             </div>
             <div class="feature-item">
-                <h3>🧠 Interaktif</h3>
-                <p>HTMX membuat halaman dinamis tanpa JavaScript berat</p>
+                <h3>🧠 Highly Interactive</h3>
+                <p>HTMX enables dynamic frontend interactions without the JavaScript bloat</p>
             </div>
             <div class="feature-item">
-                <h3>🛡️ Aman</h3>
-                <p>Type safety Rust mencegah banyak bug</p>
+                <h3>🛡️ Type Safe</h3>
+                <p>Leveraging Rust's strict memory safety to eliminate critical bugs</p>
             </div>
         </div>
         
-        <!-- Tombol Interaktif dengan HTMX -->
+        <!-- Interactive HTMX Buttons -->
         <button class="btn" 
-                hx-get="/api/sapa" 
-                hx-target="#sapaan"
+                hx-get="/api/greet" 
+                hx-target="#interaction-result"
                 hx-swap="innerHTML"
                 hx-trigger="click">
-            👋 Klik untuk Disapa
+            👋 Say Hello
         </button>
         
         <button class="btn" 
-                hx-get="/api/waktu" 
-                hx-target="#sapaan"
+                hx-get="/api/time" 
+                hx-target="#interaction-result"
                 hx-swap="innerHTML"
                 hx-trigger="click">
-            🕐 Lihat Waktu
+            🕐 Check Time
         </button>
         
-        <!-- Tempat untuk menampilkan hasil interaksi -->
-        <div id="sapaan">
-            <p style="color: #999;">Klik tombol di atas untuk berinteraksi...</p>
+        <!-- Container for interaction results -->
+        <div id="interaction-result">
+            <p style="color: #999;">Click the buttons above to interact...</p>
         </div>
         
         <!-- Footer -->
         <p style="margin-top: 40px; color: #999; font-size: 0.9rem;">
-            &copy; 2026 DemX - Dibuat dengan ❤️ menggunakan Rust & HTMX
+            &copy; 2026 DemX - Built with ❤️ using Rust & HTMX
         </p>
     </div>
 </body>
